@@ -18,6 +18,18 @@ If you are new to Aerie, get started [by reviewing the documentation in the Aeri
 Once you have installed Aerie, familiarize yourself with the Firesat mission.
 
 To ingest .VP and .SAF files, follow the instructions in the DSN Utilities [README](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/tree/71fd4524e01dcc4f8b839017b9bf593658797cf9#readme).
-
 # Importing External Data into Aerie
+
+To import external data into Aerie, first ensure that the external data source is being included in the jar. If using IntelliJ, place your data within the `Resources` folder and update the Project Structure to include the `Resources` directory in the product root:
+![image (4)](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/assets/19382822/18d3e6d3-bc89-40b8-964f-4f7a352095e6)
+
+![Screenshot 2023-07-21 at 2 52 29 PM](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/assets/19382822/c39c979e-1631-493e-90e8-6fe29c98234f)
+
+In the near future, the approach to reading in files will be updated to be more seamless. Until then, build the jar with the external data files. If you store external data in a different location within the jar, update the related file paths. 
+
+Alternatively, you can replace the data in the DSN Multi-Mission Mode [Resources/data.txt](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/blob/external-data/src/main/resources/data.json), update any related resources, and build the jar as you normally would.
+
+Once the jar is built, the resources' values can be viewed in the Aerie UI.  Here is an image of the UI displaying the `elevation` and `azimuth` resources.  
+<img width="1237" alt="Screenshot 2023-07-25 at 8 43 47 AM" src="https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/assets/19382822/aacc633f-f4df-4092-a302-aea153e8b32b">
+
 
