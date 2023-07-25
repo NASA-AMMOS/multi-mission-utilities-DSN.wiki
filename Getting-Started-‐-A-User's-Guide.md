@@ -21,6 +21,7 @@ To ingest .VP and .SAF files, follow the instructions in the DSN Utilities [READ
 # Importing External Data into Aerie
 
 To import external data into Aerie, first ensure that the external data source is being included in the jar. If using IntelliJ, place your data within the `Resources` folder and update the Project Structure to include the `Resources` directory in the product root:
+
 ![image (4)](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/assets/19382822/18d3e6d3-bc89-40b8-964f-4f7a352095e6)
 
 ![Screenshot 2023-07-21 at 2 52 29 PM](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/assets/19382822/c39c979e-1631-493e-90e8-6fe29c98234f)
