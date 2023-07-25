@@ -9,6 +9,8 @@ DSN Utilities are one of the multi-mission utilities in Aerie's Multi-Mission Ut
 # Background: Importing and Exporting a .SAF File
 The currently supported standards include the legacy text based 0245 SIS for the .SAF. Each line item in the .SAF corresponds to a station allocation. Aerie's DSN Utilities has a Station Allocation activity. When a .SAF is imported into Aerie, a Station Allocation activity instance is created for each line item. 
 
+A .SAF has a header with metadata about a mission and the DSN station. The line-items in a .SAF include the pass type (an enum), the start of the allocation (SOA), the beginning of the track (BOT), the end of the track (EOT), and the end of the activity (EOA). The .SAF alsp has antenna ID. These values are the parameters to a `DSN_Track` activity, which can be found in this repository [here](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/blob/main/src/main/java/dsn/activities/DSN_Track.java).
+
 # Background: Importing and Exporting a .VP File
 The currently supported file format is JPL OPS-6-15. Each line item in the .VP file corresponds to a view period event. Aerie's DSN Utilities has a View Period activity. When a .VP is imported into Aerie, a View Period activity instance is created for each line item. 
 
