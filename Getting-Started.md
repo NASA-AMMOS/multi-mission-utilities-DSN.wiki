@@ -10,7 +10,7 @@ DSN Utilities are one of the multi-mission utilities in Aerie's Multi-Mission Ut
 The currently supported standards include the legacy text based 0245 SIS for the .SAF. Each line item in the .SAF corresponds to a station allocation. Aerie's DSN Utilities has a Station Allocation activity. When a .SAF is imported into Aerie, a Station Allocation activity instance is created for each line item. 
 
 # Background: Importing and Exporting a .VP File
-The currently supported file format is [link]. Each line item in the .VP file corresponds to a view period event. Aerie's DSN Utilities has a View Period activity. When a .VP is imported into Aerie, a View Period activity instance is created for each line item. 
+The currently supported file format is JPL OPS-6-15. Each line item in the .VP file corresponds to a view period event. Aerie's DSN Utilities has a View Period activity. When a .VP is imported into Aerie, a View Period activity instance is created for each line item. 
 
 # Getting Started with File Import and Export
 If you are new to Aerie, get started [by reviewing the documentation in the Aerie repository](https://github.com/NASA-AMMOS/aerie).
