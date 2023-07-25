@@ -17,3 +17,4 @@ These diagrams were made using the [C4 model](https://c4model.com/). As we updat
 
 <img width="800" alt="Screenshot 2023-07-25 at 10 40 29 AM" src="https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/assets/19382822/f6dfd52c-1f30-4374-ad67-22130bd44e4b">
 
+# Creating Custom Ground Station Interfaces
