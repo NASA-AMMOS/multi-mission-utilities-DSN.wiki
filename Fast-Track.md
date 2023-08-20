@@ -14,4 +14,11 @@
 
 8. To compute the azimuth, elevation, and/or View Period to multiple DSSs from the point of view of a spacecraft, read the [az_el_vp.py](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/tree/main/python_scripts/libaerie/spice_calcs) documentation. 
 
+Here are example screen-shots of the Aerie UI displaying View Periods computed from Spice and Azimuth and Elevation for DSSs:
+
+<img width="1900" alt="Screenshot 2023-08-19 at 10 16 34 PM" src="https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/assets/19382822/45ef7c10-eec1-4737-a6ee-96ef0c165a00">
+
+<img width="1899" alt="Screenshot 2023-08-19 at 10 18 15 PM" src="https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/assets/19382822/0e253be5-de52-4859-9598-15f0be3660c3">
+
+
 
