@@ -12,6 +12,6 @@
 
 7. To export Station Allocation and View Period activities from your plan into a .SAF or .VP, read the [import_activities.py](6. To add Station Allocation and View Period events to your plan, read the [export_activities.py](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/tree/product_export/python_scripts/docs) documentation.
 
-8. To compute the azimuth, elevation, and/or View Period to multiple DSSs from the point of view of a spacecraft, read the [az_el_vp.py](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/blob/product_export/python_scripts/README.md) documentation. 
+8. To compute the azimuth, elevation, and/or View Period to multiple DSSs from the point of view of a spacecraft, read the [az_el_vp.py](https://github.com/NASA-AMMOS/multi-mission-utilities-DSN/tree/main/python_scripts/libaerie/spice_calcs) documentation. 
 
 
