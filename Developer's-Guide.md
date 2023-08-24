@@ -5,8 +5,10 @@ The user represents a mission planner, who is interested in working on mission p
 
 (Note this process does not exist yet, but is a suggestion for the future.)
 
-1. The user will deploy Aerie, and familiarize themselves with the basics of Aerie using a premade jar provided by Aerie.
-2. The user will become familiar with creating a jar using Aerie documentation. 
+1. The user will deploy Aerie, and familiarize themselves with the basics of Aerie using a premade jar provided by Aerie. A user will pick the jar that is closest in domain to their project. 
+2. The user will become familiar with creating a jar using a sample Aerie repository (such as Firesat) and Aerie documentation. 
+3. The user will use an approach, like Spring Boot, to select all the "plugins" they need to get started (e.g. DSN, power, etc.) There will be different configurations/versions a user can leverage (e.g. firesat, lunar, deep space, etc.)
+
 3. The user will then import multi-mission-utilies-DSN as a library into their Aerie model, or clone this DSN repository. 
 4. The user will open an Aerie Configuration Management tool, where they can specify the following things:
    * The NAIF and DSN ID of their spacecraft 
