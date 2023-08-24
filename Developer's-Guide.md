@@ -5,12 +5,18 @@ The user represents a mission planner, who is interested in working on mission p
 
 (Note this process does not exist yet, but is a suggestion for the future.)
 
-1. The user will deploy Aerie, and familiarize themselves with the basics of Aerie using a premade jar provided by Aerie. A user will pick the jar that is closest in domain to their project. 
-2. The user will become familiar with creating a jar using a sample Aerie repository (such as Firesat) and Aerie documentation. 
-3. The user will use an approach, like Spring Boot, to select all the "plugins" they need to get started (e.g. DSN, power, etc.) There will be different configurations/versions a user can leverage (e.g. firesat, lunar, deep space, etc.)
+0. User visits UI tool that helps them become familiar with Aerie and understand available options This is an Aerie deployment provided and managed by Aerie. User may be able to even deploy their own instance with this tool. Aerie will have different missions represented. 
+1. The user will deploy Aerie, and familiarize themselves with the basics of Aerie using a premade jar provided by Aerie. A user will pick the jar that is closest in domain to their project, or pick a "bare-bones" one if they are just getting started. 
+   * There will be many flavors of jars to choose from (firesat + lunar, firesat + deep space, etc.)
+2. The user will become familiar with building the jar they chose.
+3. Actual configuration step for mission specific values? This step will help the user go from using the existing mission model to creating your own.
 
-3. The user will then import multi-mission-utilies-DSN as a library into their Aerie model, or clone this DSN repository. 
-4. The user will open an Aerie Configuration Management tool, where they can specify the following things:
+***
+
+3. The user will use an approach, like Spring Boot, to select all the "plugins" they need to get started (e.g. DSN, power, etc.) There will be different configurations/versions a user can leverage (e.g. firesat, lunar, deep space, etc.)
+   * The configuration will effectively manage importing the necessary libraries (like the DSN utilities)
+  
+   The user will open an Aerie Configuration Management tool, where they can specify the following things:
    * The NAIF and DSN ID of their spacecraft 
    * The time delta between Spice computations
    * Their plan ID
