@@ -1,11 +1,14 @@
 # Future Suggestions for Aerie User Centric Software Design
 The current approach to computing geometry-based values, like elevation, azimuth, or view periods, requires the user to design and develop their own configuration management system. The examples here can be thought of as a starting point for new users. However, as Aerie continues to mature multi-mission-utilities, an Aerie available configuration management system will be provided. This is the suggested blueprint for the process that a user should take from start to finish. This process minimizes additional configuration work a user has to do. 
 
+The user represents a mission planner, who is interested in working on mission planning with Aerie as soon as possible. This user wants to minimize the amount they work on the software outside of mission plan specifics. This use case is meant to minimize the amount of software-specific work a user has to do to begin planning.
+
 (Note this process does not exist yet, but is a suggestion for the future.)
 
-1. The user will deploy Aerie, and familiarize themselves with the basics of Aerie.
-2. The user will then import multi-mission-utilies-DSN as a library into their Aerie model, or clone this DSN repository. 
-3. The user will open an Aerie Configuration Management tool, where they can specify the following things:
+1. The user will deploy Aerie, and familiarize themselves with the basics of Aerie using a premade jar provided by Aerie.
+2. The user will become familiar with creating a jar using Aerie documentation. 
+3. The user will then import multi-mission-utilies-DSN as a library into their Aerie model, or clone this DSN repository. 
+4. The user will open an Aerie Configuration Management tool, where they can specify the following things:
    * The NAIF and DSN ID of their spacecraft 
    * The time delta between Spice computations
    * Their plan ID
