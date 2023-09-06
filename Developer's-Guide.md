@@ -5,7 +5,18 @@ The user represents a mission planner, who is interested in working on mission p
 
 (Note this process does not exist yet, but is a suggestion for the future.)
 
-0. User visits UI tool that helps them become familiar with Aerie and understand available options This is an Aerie deployment provided and managed by Aerie. User may be able to even deploy their own instance with this tool. Aerie will have different missions represented. 
+0. User searches the internet for Aerie. The first link they see should be the landing page. 
+1. The landing page prompts the user to enter information about a mission they are interested in. (e.g. a UI for a lander mission, deep-space, etc.)
+2. User clicks on the link the landing page generates for them. This link takes them to a publicly deployed version of the Aerie UI with a pre-built plan and view that meets the needs they specified in Step 1. 
+3. User evaluates the tool and modifies the plan and view to meet their needs. User uses Aerie documentation to help them with this step. 
+
+
+Features
+* Set of read-only plans 
+* Ability to clone/branch/copy one of the plans so it can be modified 
+* Guided documentation embedded in iFrame (useful for new users e.g. dragging activities requires holding down shift key)
+
+ This is an Aerie deployment provided and managed by Aerie. User may be able to even deploy their own instance with this tool. Aerie will have different missions represented. 
 1. The user will deploy Aerie, and familiarize themselves with the basics of Aerie using a premade jar provided by Aerie. A user will pick the jar that is closest in domain to their project, or pick a "bare-bones" one if they are just getting started. 
    * There will be many flavors of jars to choose from (firesat + lunar, firesat + deep space, etc.)
 2. The user will become familiar with building the jar they chose.
