@@ -27,7 +27,7 @@ Features
 * Model Configuration -> 2 flavors, 1. simulation configuration (e.g. spice kernels user wants) and 2. model based configuration (e.g. related to activities, what antennas you want, what objects you want to compute geometry for, etc.)
 * Would be nice for user to be able to browse local file system and select files, like kernels, that users want in the Aerie UI (step 3). Could have custom kernel as baseline for UI. 
 * Configure what resources get computed (empty resources?) as a performance optimization - maybe used the Aerie equivalent to arrayed resources
-
+* Move Jar packages from GitHub to Maven 
 
 
  This is an Aerie deployment provided and managed by Aerie. User may be able to even deploy their own instance with this tool. Aerie will have different missions represented. 
