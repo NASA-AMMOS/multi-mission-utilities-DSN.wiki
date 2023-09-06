@@ -9,12 +9,23 @@ The user represents a mission planner, who is interested in working on mission p
 1. The landing page prompts the user to enter information about a mission they are interested in. (e.g. a UI for a lander mission, deep-space, etc.)
 2. User clicks on the link the landing page generates for them. This link takes them to a publicly deployed version of the Aerie UI with a pre-built plan and view that meets the needs they specified in Step 1. 
 3. User evaluates the tool and modifies the plan and view to meet their needs. User uses Aerie documentation to help them with this step. 
+4. User can click a prompt for deploying locally which routes them to the Quick Start guide to deployment. 
 
+At this point, the user can proceed in a few ways:
+
+A. Build constraints and scheduling rules using existing Jar
+B. Clone related repo, build specific Jar
+C. Clone related repo, customize model (e.g. change activities, add resources, etc.), re-build specific Jar
 
 Features
-* Set of read-only plans 
+* Set of read-only plans, constraints, scheduling rules
 * Ability to clone/branch/copy one of the plans so it can be modified 
-* Guided documentation embedded in iFrame (useful for new users e.g. dragging activities requires holding down shift key)
+* Guided documentation embedded in iFrame (useful for new users e.g. dragging activities requires holding down shift key). This will be an added benefit considering the existing Aerie quick start videos available. 
+* We considered shared instances and letting users upload new jars on new instances. We can also provide a docker-compose yaml for easy local deployment, but we need to provide documentation on how users can stand up their own server to leverage sharing capabilities. 
+* Consider providing capability to modify/create constraints and scheduling rules in UI (Step 3).
+* Have the ADT be connected to the shared Aerie UI instance so that users can edit activities 
+* Model Configuration -> 2 flavors, 1. simulation configuration (e.g. spice kernels user wants) and 2. model based configuration (e.g. related to activities, what antennas you want, what objects you want to compute geometry for, etc.)
+
 
  This is an Aerie deployment provided and managed by Aerie. User may be able to even deploy their own instance with this tool. Aerie will have different missions represented. 
 1. The user will deploy Aerie, and familiarize themselves with the basics of Aerie using a premade jar provided by Aerie. A user will pick the jar that is closest in domain to their project, or pick a "bare-bones" one if they are just getting started. 
