@@ -8,7 +8,7 @@ The user represents a mission planner, who is interested in working on mission p
 0. User searches the internet for Aerie. The first link they see should be the landing page. 
 1. The landing page prompts the user to enter information about a mission they are interested in. (e.g. a UI for a lander mission, deep-space, etc.)
 2. User clicks on the link the landing page generates for them. This link takes them to a publicly deployed version of the Aerie UI with a pre-built plan and view that meets the needs they specified in Step 1. 
-3. User evaluates the tool and modifies the plan and view to meet their needs. User uses Aerie documentation to help them with this step. 
+3. User evaluates the tool and modifies the plan and view to meet their needs. User can modify plan using configuration tools. User uses Aerie documentation to help them with this step. 
 4. User can click a prompt for deploying locally which routes them to the Quick Start guide to deployment. 
 
 At this point, the user can proceed in a few ways:
@@ -25,6 +25,9 @@ Features
 * Consider providing capability to modify/create constraints and scheduling rules in UI (Step 3).
 * Have the ADT be connected to the shared Aerie UI instance so that users can edit activities 
 * Model Configuration -> 2 flavors, 1. simulation configuration (e.g. spice kernels user wants) and 2. model based configuration (e.g. related to activities, what antennas you want, what objects you want to compute geometry for, etc.)
+* Would be nice for user to be able to browse local file system and select files, like kernels, that users want in the Aerie UI (step 3). Could have custom kernel as baseline for UI. 
+* Configure what resources get computed (empty resources?) as a performance optimization - maybe used the Aerie equivalent to arrayed resources
+
 
 
  This is an Aerie deployment provided and managed by Aerie. User may be able to even deploy their own instance with this tool. Aerie will have different missions represented. 
